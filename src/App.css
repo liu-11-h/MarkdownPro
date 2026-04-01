@@ -1,0 +1,255 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--sans);
+  line-height: 1.6;
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  min-height: 100vh;
+}
+
+.markdown-pro {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.toolbar {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.toolbar h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.editor-container {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+.editor-section {
+  flex: 1;
+  display: flex;
+  border-right: 1px solid var(--border-color);
+  background-color: var(--editor-bg);
+}
+
+.line-numbers {
+  background-color: var(--line-number-bg);
+  padding: 1rem 0.5rem;
+  text-align: right;
+  border-right: 1px solid var(--border-color);
+}
+
+.line-number {
+  font-family: var(--mono);
+  font-size: 14px;
+  color: var(--line-number-color);
+  line-height: 1.5;
+  padding: 0 0.5rem;
+}
+
+.markdown-textarea {
+  flex: 1;
+  padding: 1rem;
+  border: none;
+  font-family: var(--mono);
+  font-size: 14px;
+  line-height: 1.5;
+  resize: none;
+  outline: none;
+  background-color: var(--editor-bg);
+  color: var(--text-color);
+  transition: all 0.2s ease;
+}
+
+.markdown-textarea:focus {
+  box-shadow: 0 0 0 2px var(--primary-color);
+}
+
+.preview-section {
+  flex: 1;
+  background-color: var(--editor-bg);
+  overflow-y: auto;
+}
+
+.markdown-preview {
+  padding: 1rem 2rem;
+  line-height: 1.7;
+}
+
+.markdown-preview h1 {
+  font-size: 2rem;
+  margin: 1.5rem 0 1rem;
+  color: var(--text-color);
+  font-weight: 700;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 0.5rem;
+}
+
+.markdown-preview h2 {
+  font-size: 1.5rem;
+  margin: 1.25rem 0 0.75rem;
+  color: var(--text-color);
+  font-weight: 600;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 0.5rem;
+}
+
+.markdown-preview h3 {
+  font-size: 1.25rem;
+  margin: 1rem 0 0.5rem;
+  color: var(--text-color);
+  font-weight: 600;
+}
+
+.markdown-preview p {
+  margin-bottom: 1rem;
+  color: var(--text-color);
+}
+
+.markdown-preview ul,
+.markdown-preview ol {
+  margin-bottom: 1rem;
+  padding-left: 2rem;
+}
+
+.markdown-preview li {
+  margin-bottom: 0.5rem;
+  color: var(--text-color);
+}
+
+.markdown-preview a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.markdown-preview a:hover {
+  text-decoration: underline;
+}
+
+.markdown-preview code {
+  background-color: var(--code-bg);
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-family: var(--mono);
+  font-size: 0.9rem;
+  color: var(--accent);
+}
+
+.markdown-preview pre {
+  background-color: var(--code-bg);
+  padding: 1rem;
+  border-radius: 4px;
+  overflow-x: auto;
+  margin-bottom: 1rem;
+  border: 1px solid var(--border-color);
+}
+
+.markdown-preview pre code {
+  background-color: transparent;
+  padding: 0;
+  color: var(--text-color);
+}
+
+.markdown-preview blockquote {
+  border-left: 4px solid var(--blockquote-border);
+  padding-left: 1rem;
+  margin: 1rem 0;
+  color: var(--text-color);
+  background-color: var(--blockquote-bg);
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  font-style: italic;
+}
+
+.markdown-preview strong {
+  font-weight: 700;
+  color: var(--text-color);
+}
+
+.markdown-preview em {
+  font-style: italic;
+  color: var(--text-color);
+}
+
+.markdown-preview table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.markdown-preview th,
+.markdown-preview td {
+  border: 1px solid var(--table-border);
+  padding: 0.5rem 1rem;
+  text-align: left;
+}
+
+.markdown-preview th {
+  background-color: var(--table-header-bg);
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .editor-container {
+    flex-direction: column;
+  }
+  
+  .editor-section {
+    border-right: none;
+    border-bottom: 1px solid var(--border-color);
+  }
+  
+  .markdown-textarea,
+  .markdown-preview {
+    height: 500px;
+  }
+}
+
+/* 语法高亮样式 */
+.markdown-preview .hljs {
+  display: block;
+  overflow-x: auto;
+  padding: 1rem;
+  background: var(--code-bg);
+  border-radius: 4px;
+  border: 1px solid var(--border-color);
+}
+
+.markdown-preview .hljs-keyword {
+  color: #7c4dff;
+  font-weight: bold;
+}
+
+.markdown-preview .hljs-string {
+  color: #e65100;
+}
+
+.markdown-preview .hljs-comment {
+  color: #616161;
+  font-style: italic;
+}
+
+.markdown-preview .hljs-number {
+  color: #0097a7;
+}
+
+.markdown-preview .hljs-function {
+  color: #00796b;
+}
+
+.markdown-preview .hljs-variable {
+  color: #303f9f;
+}
