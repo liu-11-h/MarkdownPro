@@ -1,16 +1,75 @@
-# React + Vite
+# MarkdownPro - React Markdown 编辑器
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![MarkdownPro](https://img.shields.io/badge/MarkdownPro-v1.0.0-blue.svg)
+![React](https://img.shields.io/badge/React-18.0+-blue.svg)
+![Vite](https://img.shields.io/badge/Vite-4.0+-green.svg)
 
-Currently, two official plugins are available:
+## 项目简介
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+MarkdownPro 是一个基于 React 的 Markdown 编辑器，提供实时预览、语法高亮、多种导出等功能，帮助您更高效地编写和管理 Markdown 文档。
 
-## React Compiler
+## 功能特性
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **实时预览**：编辑内容实时显示预览效果
+- **语法高亮**：支持多种编程语言的代码语法高亮
+- **导出功能**：支持将 Markdown 内容导出为 .md 文件
+- **响应式设计**：完美适配各种屏幕尺寸
+- **本地存储**：自动保存编辑内容到本地存储
+- **用户友好**：简洁直观的界面设计
 
-## Expanding the ESLint configuration
+## 技术栈
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React 18+
+- Vite 4+
+- Markdown-it
+- Highlight.js
+
+## 快速开始
+
+### 安装依赖
+
+```bash
+npm install
+```
+
+### 启动开发服务器
+
+```bash
+npm run dev
+```
+
+### 构建生产版本
+
+```bash
+npm run build
+```
+
+## 使用指南
+
+1. 在左侧编辑器中输入 Markdown 内容
+2. 右侧实时显示预览效果
+3. 使用顶部工具栏的按钮进行导出、清空或重置操作
+
+## 示例
+
+```javascript
+console.log("Hello MarkdownPro!");
+```
+
+## 贡献指南
+
+欢迎提交 Issue 和 Pull Request 来帮助改进这个项目！
+
+## 许可证
+
+MIT License
+
+## 致谢
+
+- [React](https://reactjs.org/)
+- [Markdown-it](https://markdown-it.github.io/)
+- [Highlight.js](https://highlightjs.org/)
+
+---
+
+**祝您使用愉快！** 🚀
